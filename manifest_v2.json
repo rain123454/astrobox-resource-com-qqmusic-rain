@@ -1,0 +1,30 @@
+{
+  "item": {
+    "id": "com.qqmusic.rain",
+    "restype": "quick_app",
+    "name": "更好的QQ音乐",
+    "description": "更好的QQ音乐，加入了搜索，推荐等功能。在后续会加入语音转文字的功能（待我再研究研究，不会太久）红米watch系列后续陆续适配",
+    "preview": [
+      "media/shot1798765941.png",
+      "media/shot1798765945.png",
+      "media/shot1798765938.png"
+    ],
+    "icon": "media/qqmusic-official-icon-144.png",
+    "cover": "media/IMG_20270101_093213.png",
+    "author": [
+      {
+        "name": "w5",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmws5": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.qqmusic.rain.release.1.0.0.rpk",
+      "versionCode": 2000
+    }
+  },
+  "ext": {}
+}
