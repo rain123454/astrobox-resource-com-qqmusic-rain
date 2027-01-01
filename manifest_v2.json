@@ -3,7 +3,7 @@
     "id": "com.qqmusic.rain",
     "restype": "quick_app",
     "name": "更好的QQ音乐",
-    "description": "更好的QQ音乐，加入了搜索，推荐等功能。在后续会加入语音转文字的功能（待我再研究研究，不会太久）红米watch系列后续陆续适配",
+    "description": "更好的QQ音乐，加入了搜索，推荐等功能。在后续会加入语音转文字的功能（待我再研究研究，不会太久）已适配s3/s4/s5/rw5/rw6",
     "preview": [
       "media/shot1798765941.png",
       "media/shot1798765945.png",
@@ -21,10 +21,100 @@
   "links": [],
   "downloads": {
     "xmws5": {
+      "version": "1.0.1",
+      "file_name": "downloads/com.qqmusic.rain.release.1.0.1.rpk",
+      "versionCode": 2004,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "1.修复随机播放的bug"
+        }
+      ],
+      "sha256": "42b3d9404a13a2cd2064e5ed3e0cb86cdc7469434c1d6ae5ae0d4824e5edc231"
+    },
+    "xmrw5": {
       "version": "1.0.0",
       "file_name": "downloads/com.qqmusic.rain.release.1.0.0.rpk",
-      "versionCode": 2000
+      "versionCode": 2003,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "1.初始版本"
+        }
+      ],
+      "sha256": "7b47395c7131ba19e50147e796326a81ed3f67ecaaffbc496cdb96a1f4c18c76"
+    },
+    "xmrw5xring": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.qqmusic.rain.release.1.0.0.rpk",
+      "versionCode": 2003,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "1.初始版本"
+        }
+      ],
+      "sha256": "7b47395c7131ba19e50147e796326a81ed3f67ecaaffbc496cdb96a1f4c18c76"
+    },
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.qqmusic.rain.release.1.0.0-xmrw6.rpk",
+      "versionCode": 2003,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "1.初始版本"
+        }
+      ],
+      "sha256": "54a9aaa8217302af75e0b8237aaee9fd24fb56dc6b3789d69d8dafb751c472fe"
+    },
+    "xmws3": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.qqmusic.rain.release.1.0.0-xmws3.rpk",
+      "versionCode": 2003,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "1.初始版本"
+        }
+      ],
+      "sha256": "ae30a23cfd2e1d28a71e35ca31a470936092640887c2ff258a16844acfc2235a"
+    },
+    "xmws4xring": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.qqmusic.rain.release.1.0.0-xmws4xring.rpk",
+      "versionCode": 2003,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "1.初始版本"
+        }
+      ],
+      "sha256": "1f8964f2c279a260363f4116698e666802b2c1baa0b28a613675c3be211de043"
+    },
+    "xmws4": {
+      "version": "1.0.0",
+      "file_name": "downloads/com.qqmusic.rain.release.1.0.0-xmws4xring.rpk",
+      "versionCode": 2003,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "1.初始版本"
+        }
+      ],
+      "sha256": "1f8964f2c279a260363f4116698e666802b2c1baa0b28a613675c3be211de043"
     }
   },
-  "ext": {}
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true,
+    "resourceCryptoV2": {
+      "xmws5": "42b3d9404a13a2cd2064e5ed3e0cb86cdc7469434c1d6ae5ae0d4824e5edc231",
+      "xmrw5": "7b47395c7131ba19e50147e796326a81ed3f67ecaaffbc496cdb96a1f4c18c76",
+      "xmrw5xring": "7b47395c7131ba19e50147e796326a81ed3f67ecaaffbc496cdb96a1f4c18c76",
+      "xmrw6": "54a9aaa8217302af75e0b8237aaee9fd24fb56dc6b3789d69d8dafb751c472fe",
+      "xmws3": "ae30a23cfd2e1d28a71e35ca31a470936092640887c2ff258a16844acfc2235a",
+      "xmws4xring": "1f8964f2c279a260363f4116698e666802b2c1baa0b28a613675c3be211de043",
+      "xmws4": "1f8964f2c279a260363f4116698e666802b2c1baa0b28a613675c3be211de043"
+    }
+  }
 }
