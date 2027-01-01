@@ -21,100 +21,133 @@
   "links": [],
   "downloads": {
     "xmws5": {
-      "version": "1.0.1",
-      "file_name": "downloads/com.qqmusic.rain.release.1.0.1.rpk",
-      "versionCode": 2004,
+      "version": "1.0.2",
+      "file_name": "downloads/com.qqmusic.rain.release.1.0.2.rpk",
+      "versionCode": 2006,
       "updatelogs": [
+        {
+          "version": "1.0.2",
+          "content": "1.修复播放列表页只显示标题、不显示歌曲的问题"
+        },
         {
           "version": "1.0.1",
           "content": "1.修复随机播放的bug"
         }
       ],
-      "sha256": "42b3d9404a13a2cd2064e5ed3e0cb86cdc7469434c1d6ae5ae0d4824e5edc231"
+      "sha256": "88d3e108b32fb18af3b1311a0d88a6b46772c1d2d821da6f0a39557a4a4d9641"
     },
     "xmrw5": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.qqmusic.rain.release.1.0.0.rpk",
-      "versionCode": 2003,
+      "version": "1.0.2",
+      "file_name": "downloads/com.qqmusic.rain.release.1.0.2-xmrw5.rpk",
+      "versionCode": 2006,
       "updatelogs": [
+        {
+          "version": "1.0.2",
+          "content": "1.修复播放列表页只显示标题、不显示歌曲的问题\n2.修复底栏UI问题"
+        },
         {
           "version": "1.0.0",
           "content": "1.初始版本"
         }
       ],
-      "sha256": "7b47395c7131ba19e50147e796326a81ed3f67ecaaffbc496cdb96a1f4c18c76"
+      "sha256": "49c54631ad5108bbf032e3ea9942ad200fb417142a497f28ae765dde13e0cf69"
     },
     "xmrw5xring": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.qqmusic.rain.release.1.0.0.rpk",
-      "versionCode": 2003,
+      "version": "1.0.2",
+      "file_name": "downloads/com.qqmusic.rain.release.1.0.2-xmrw5xring.rpk",
+      "versionCode": 2006,
       "updatelogs": [
+        {
+          "version": "1.0.2",
+          "content": "1.修复播放列表页只显示标题、不显示歌曲的问题\n2.修复底栏UI问题"
+        },
         {
           "version": "1.0.0",
           "content": "1.初始版本"
         }
       ],
-      "sha256": "7b47395c7131ba19e50147e796326a81ed3f67ecaaffbc496cdb96a1f4c18c76"
+      "sha256": "075ffddae92fef1b7f0466800b66acea941f424eb2e29bf7ca598c76a89108ff"
     },
     "xmrw6": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.qqmusic.rain.release.1.0.0-xmrw6.rpk",
-      "versionCode": 2003,
+      "version": "1.0.2",
+      "file_name": "downloads/com.qqmusic.rain.release.1.0.2-xmrw6.rpk",
+      "versionCode": 2006,
       "updatelogs": [
+        {
+          "version": "1.0.2",
+          "content": "1.修复播放列表页只显示标题、不显示歌曲的问题\n2.修复底栏UI问题"
+        },
         {
           "version": "1.0.0",
           "content": "1.初始版本"
         }
       ],
-      "sha256": "54a9aaa8217302af75e0b8237aaee9fd24fb56dc6b3789d69d8dafb751c472fe"
+      "sha256": "df45cd251d415aa5b41b2cfa372136f3f2e65ae5cfc897939027ca918a988ff3"
     },
     "xmws3": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.qqmusic.rain.release.1.0.0-xmws3.rpk",
-      "versionCode": 2003,
+      "version": "1.0.1",
+      "file_name": "downloads/com.qqmusic.rain.release.1.0.1.rpk",
+      "versionCode": 2005,
       "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "1.修复播放列表页只显示标题、不显示歌曲的问题"
+        },
         {
           "version": "1.0.0",
           "content": "1.初始版本"
         }
       ],
-      "sha256": "ae30a23cfd2e1d28a71e35ca31a470936092640887c2ff258a16844acfc2235a"
+      "sha256": "c40e27225f6278b7f0b3d4106d26ac4be93cbf1a3f9675728601e5ff4a664827"
     },
     "xmws4xring": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.qqmusic.rain.release.1.0.0-xmws4xring.rpk",
-      "versionCode": 2003,
+      "version": "1.0.1",
+      "file_name": "downloads/com.qqmusic.rain.release.1.0.1-xmws4xring.rpk",
+      "versionCode": 2005,
       "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "1.修复播放列表页只显示标题、不显示歌曲的问题"
+        },
         {
           "version": "1.0.0",
           "content": "1.初始版本"
         }
       ],
-      "sha256": "1f8964f2c279a260363f4116698e666802b2c1baa0b28a613675c3be211de043"
+      "sha256": "2faa54f7dff24debee698ea950a1e01fd62a48baeefba9640d99e1a935269ce6"
     },
     "xmws4": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.qqmusic.rain.release.1.0.0-xmws4xring.rpk",
-      "versionCode": 2003,
+      "version": "1.0.1",
+      "file_name": "downloads/com.qqmusic.rain.release.1.0.1-xmws4xring.rpk",
+      "versionCode": 2005,
       "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "1.修复播放列表页只显示标题、不显示歌曲的问题"
+        },
         {
           "version": "1.0.0",
           "content": "1.初始版本"
         }
       ],
-      "sha256": "1f8964f2c279a260363f4116698e666802b2c1baa0b28a613675c3be211de043"
+      "sha256": "2faa54f7dff24debee698ea950a1e01fd62a48baeefba9640d99e1a935269ce6"
     }
   },
   "ext": {
+    "forceUpdate": {
+      "version": "1.0.2",
+      "strategy": "prompt",
+      "reason": "修复了致命BUG"
+    },
     "enableAstroBoxCreatorFeatures": true,
     "resourceCryptoV2": {
-      "xmws5": "42b3d9404a13a2cd2064e5ed3e0cb86cdc7469434c1d6ae5ae0d4824e5edc231",
-      "xmrw5": "7b47395c7131ba19e50147e796326a81ed3f67ecaaffbc496cdb96a1f4c18c76",
-      "xmrw5xring": "7b47395c7131ba19e50147e796326a81ed3f67ecaaffbc496cdb96a1f4c18c76",
-      "xmrw6": "54a9aaa8217302af75e0b8237aaee9fd24fb56dc6b3789d69d8dafb751c472fe",
-      "xmws3": "ae30a23cfd2e1d28a71e35ca31a470936092640887c2ff258a16844acfc2235a",
-      "xmws4xring": "1f8964f2c279a260363f4116698e666802b2c1baa0b28a613675c3be211de043",
-      "xmws4": "1f8964f2c279a260363f4116698e666802b2c1baa0b28a613675c3be211de043"
+      "xmws5": "88d3e108b32fb18af3b1311a0d88a6b46772c1d2d821da6f0a39557a4a4d9641",
+      "xmrw5": "49c54631ad5108bbf032e3ea9942ad200fb417142a497f28ae765dde13e0cf69",
+      "xmrw5xring": "075ffddae92fef1b7f0466800b66acea941f424eb2e29bf7ca598c76a89108ff",
+      "xmrw6": "df45cd251d415aa5b41b2cfa372136f3f2e65ae5cfc897939027ca918a988ff3",
+      "xmws3": "c40e27225f6278b7f0b3d4106d26ac4be93cbf1a3f9675728601e5ff4a664827",
+      "xmws4xring": "2faa54f7dff24debee698ea950a1e01fd62a48baeefba9640d99e1a935269ce6",
+      "xmws4": "2faa54f7dff24debee698ea950a1e01fd62a48baeefba9640d99e1a935269ce6"
     }
   }
 }
