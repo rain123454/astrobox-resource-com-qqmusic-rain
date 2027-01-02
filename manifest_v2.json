@@ -101,9 +101,9 @@
       "sha256": "c40e27225f6278b7f0b3d4106d26ac4be93cbf1a3f9675728601e5ff4a664827"
     },
     "xmws4xring": {
-      "version": "1.0.1",
-      "file_name": "downloads/com.qqmusic.rain.release.1.0.1-xmws4xring.rpk",
-      "versionCode": 2005,
+      "version": "1.0.2",
+      "file_name": "downloads/com.qqmusic.rain.release.1.0.2-xmws4xring.rpk",
+      "versionCode": 2006,
       "updatelogs": [
         {
           "version": "1.0.1",
@@ -114,7 +114,7 @@
           "content": "1.初始版本"
         }
       ],
-      "sha256": "2faa54f7dff24debee698ea950a1e01fd62a48baeefba9640d99e1a935269ce6"
+      "sha256": "f92010ef897912769526193bdb073118e86abce01862cb12037210f2867ddd7f"
     },
     "xmws4": {
       "version": "1.0.1",
@@ -146,7 +146,7 @@
       "xmrw5xring": "075ffddae92fef1b7f0466800b66acea941f424eb2e29bf7ca598c76a89108ff",
       "xmrw6": "df45cd251d415aa5b41b2cfa372136f3f2e65ae5cfc897939027ca918a988ff3",
       "xmws3": "c40e27225f6278b7f0b3d4106d26ac4be93cbf1a3f9675728601e5ff4a664827",
-      "xmws4xring": "2faa54f7dff24debee698ea950a1e01fd62a48baeefba9640d99e1a935269ce6",
+      "xmws4xring": "f92010ef897912769526193bdb073118e86abce01862cb12037210f2867ddd7f",
       "xmws4": "2faa54f7dff24debee698ea950a1e01fd62a48baeefba9640d99e1a935269ce6"
     }
   }
