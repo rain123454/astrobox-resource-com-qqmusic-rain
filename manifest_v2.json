@@ -3,7 +3,7 @@
     "id": "com.qqmusic.rain",
     "restype": "quick_app",
     "name": "更好的QQ音乐",
-    "description": "更好的QQ音乐，加入了搜索，推荐等功能。在后续会加入语音转文字的功能（待我再研究研究，不会太久）已适配s3/s4/s5/rw5/rw6（W5系列听说有问题，先不更新）",
+    "description": "更好的QQ音乐，加入了搜索，推荐等功能。在后续会加入语音转文字的功能（待我再研究研究，不会太久）已适配s3/s4/s5/rw5/rw6（W5系列问题已修复）REDMI Watch5Esim版仅3.110.029固件使用，其他固件用不了，看清楚因不符合固件购买的绝不退款，如有问题请加入QQ群：1139413597",
     "preview": [
       "media/shot1798765941.png",
       "media/shot1798765945.png",
@@ -18,7 +18,13 @@
       }
     ]
   },
-  "links": [],
+  "links": [
+    {
+      "title": "QQ群",
+      "url": "https://qun.qq.com/universal-share/share?ac=1&authKey=yoJj%2FHOPHAphmEQxcxfvbj%2FUJ5whQ5MLt4sMADAsPc6FpseNCM2xV%2F%2Bc1oK3LupM&busi_data=eyJncm91cENvZGUiOiIxMTM5NDEzNTk3IiwidG9rZW4iOiJHdW0vU0F1M1FMYkdKTHU1SjM2cC9uRU9wOWVWKzRUdDlXZkZDOVprK1VnNGsrc0Zqa0FidWtIYjJyeW1MWEEwIiwidWluIjoiMjE0NzU5NjkxOCJ9&data=LakRiVslNQ70OVl2PMlQfnb677NdakWwFWePQKBYh4Vd5ddapPATHZvnK7YEvYQfDQ0beh5kokatJJ3EkkaQaw&svctype=4&tempid=h5_group_info",
+      "icon": "facebook-logo"
+    }
+  ],
   "downloads": {
     "xmws5": {
       "version": "1.0.5",
@@ -41,10 +47,14 @@
       "sha256": "28b84798e29008cd2906f68bc1bd04c3ae0a12ca8e8969bdd42b3e57cc0a0c95"
     },
     "xmrw5": {
-      "version": "1.0.2",
-      "file_name": "downloads/com.qqmusic.rain.release.1.0.2-xmrw5.rpk",
-      "versionCode": 2006,
+      "version": "1.0.5",
+      "file_name": "downloads/com.qqmusic.rain.release.1.0.5-xmrw5.rpk",
+      "versionCode": 2009,
       "updatelogs": [
+        {
+          "version": "1.0.5",
+          "content": "1.增加后台功能\n2.修复从更多、音量等页面返回时黑屏的问题\n3.返回后恢复离开前的播放器或首页位置"
+        },
         {
           "version": "1.0.2",
           "content": "1.修复播放列表页只显示标题、不显示歌曲的问题\n2.修复底栏UI问题"
@@ -54,13 +64,17 @@
           "content": "1.初始版本"
         }
       ],
-      "sha256": "49c54631ad5108bbf032e3ea9942ad200fb417142a497f28ae765dde13e0cf69"
+      "sha256": "d086e2ac84d86ae246c0b41c6cf9543bdb88e59db9c3f9f365d019c7de57b69f"
     },
     "xmrw5xring": {
-      "version": "1.0.2",
-      "file_name": "downloads/com.qqmusic.rain.release.1.0.2-xmrw5xring.rpk",
-      "versionCode": 2006,
+      "version": "1.0.6",
+      "file_name": "downloads/com.qqmusic.rain.release.1.0.6.rpk",
+      "versionCode": 2010,
       "updatelogs": [
+        {
+          "version": "1.0.6",
+          "content": "1.增加后台功能\n2.修复从更多、音量等页面返回时黑屏的问题\n3.返回后恢复离开前的播放器或首页位置"
+        },
         {
           "version": "1.0.2",
           "content": "1.修复播放列表页只显示标题、不显示歌曲的问题\n2.修复底栏UI问题"
@@ -70,7 +84,7 @@
           "content": "1.初始版本"
         }
       ],
-      "sha256": "075ffddae92fef1b7f0466800b66acea941f424eb2e29bf7ca598c76a89108ff"
+      "sha256": "daec7e6c55819739aad092306f8e92dee045869e9b1e30a056da7bb1ddf221be"
     },
     "xmrw6": {
       "version": "1.0.5",
@@ -91,26 +105,6 @@
         }
       ],
       "sha256": "b0dc6ad7a3fee96c5627ced9cc4c275ea6de44ca65e70783fd403bd1d460dce5"
-    },
-    "xmws4xring": {
-      "version": "1.0.5",
-      "file_name": "downloads/com.qqmusic.rain.release.1.0.5-xmws4xring.rpk",
-      "versionCode": 2009,
-      "updatelogs": [
-        {
-          "version": "1.0.5",
-          "content": "1.增加后台功能\n2.修复偶然性问题"
-        },
-        {
-          "version": "1.0.1",
-          "content": "1.修复播放列表页只显示标题、不显示歌曲的问题"
-        },
-        {
-          "version": "1.0.0",
-          "content": "1.初始版本"
-        }
-      ],
-      "sha256": "49e16e2bd3f946b96591234b3a3682f678ad919db4a0c8e57f84bf1416aec419"
     },
     "xmws4": {
       "version": "1.0.5",
@@ -135,17 +129,16 @@
   },
   "ext": {
     "forceUpdate": {
-      "version": "1.0.5",
+      "version": "1.0.6",
       "strategy": "prompt",
-      "reason": "1.增加后台功能\n2.修复偶然性问题"
+      "reason": "1.增加后台功能\n2.修复从更多、音量等页面返回时黑屏的问题\n3.返回后恢复离开前的播放器或首页位置（w5蓝牙，esim，s3系列）"
     },
     "enableAstroBoxCreatorFeatures": true,
     "resourceCryptoV2": {
       "xmws5": "28b84798e29008cd2906f68bc1bd04c3ae0a12ca8e8969bdd42b3e57cc0a0c95",
-      "xmrw5": "49c54631ad5108bbf032e3ea9942ad200fb417142a497f28ae765dde13e0cf69",
-      "xmrw5xring": "075ffddae92fef1b7f0466800b66acea941f424eb2e29bf7ca598c76a89108ff",
+      "xmrw5": "d086e2ac84d86ae246c0b41c6cf9543bdb88e59db9c3f9f365d019c7de57b69f",
+      "xmrw5xring": "daec7e6c55819739aad092306f8e92dee045869e9b1e30a056da7bb1ddf221be",
       "xmrw6": "b0dc6ad7a3fee96c5627ced9cc4c275ea6de44ca65e70783fd403bd1d460dce5",
-      "xmws4xring": "49e16e2bd3f946b96591234b3a3682f678ad919db4a0c8e57f84bf1416aec419",
       "xmws4": "2704f71c28bcd68806880a46f04da660ac79b3458109a6de03153ae32cfd04b5"
     }
   }
