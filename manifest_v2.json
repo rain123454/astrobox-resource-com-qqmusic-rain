@@ -125,13 +125,25 @@
         }
       ],
       "sha256": "2704f71c28bcd68806880a46f04da660ac79b3458109a6de03153ae32cfd04b5"
+    },
+    "xmws3": {
+      "version": "1.0.7",
+      "file_name": "downloads/com.qqmusic.rain.release.1.0.7.rpk",
+      "versionCode": 2011,
+      "updatelogs": [
+        {
+          "version": "1.0.7",
+          "content": "1.增加后台功能\n2.修复从更多、音量等页面返回时黑屏的问题\n3.返回后恢复离开前的播放器或首页位置"
+        }
+      ],
+      "sha256": "793e133549997904a5562032822b75a07ff88b8b2c33fdcf0d453efcf3261094"
     }
   },
   "ext": {
     "forceUpdate": {
-      "version": "1.0.6",
+      "version": "1.0.7",
       "strategy": "prompt",
-      "reason": "1.增加后台功能\n2.修复从更多、音量等页面返回时黑屏的问题\n3.返回后恢复离开前的播放器或首页位置（w5蓝牙，esim，s3系列）"
+      "reason": "1.增加后台功能\n2.修复从更多、音量等页面返回时黑屏的问题\n3.返回后恢复离开前的播放器或首页位置（s3系列）"
     },
     "enableAstroBoxCreatorFeatures": true,
     "resourceCryptoV2": {
@@ -139,7 +151,8 @@
       "xmrw5": "c4fead514128245c5b76de5a5b2ac628853e7f21c4f30247cf6e10d2e220364e",
       "xmrw5xring": "1161c8db6fee9b2b809a51a27af0028dbb2b7f185c2da4bb4c52476df14d3c01",
       "xmrw6": "b0dc6ad7a3fee96c5627ced9cc4c275ea6de44ca65e70783fd403bd1d460dce5",
-      "xmws4": "2704f71c28bcd68806880a46f04da660ac79b3458109a6de03153ae32cfd04b5"
+      "xmws4": "2704f71c28bcd68806880a46f04da660ac79b3458109a6de03153ae32cfd04b5",
+      "xmws3": "793e133549997904a5562032822b75a07ff88b8b2c33fdcf0d453efcf3261094"
     }
   }
 }
