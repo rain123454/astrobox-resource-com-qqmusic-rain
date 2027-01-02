@@ -64,7 +64,7 @@
           "content": "1.初始版本"
         }
       ],
-      "sha256": "d086e2ac84d86ae246c0b41c6cf9543bdb88e59db9c3f9f365d019c7de57b69f"
+      "sha256": "c4fead514128245c5b76de5a5b2ac628853e7f21c4f30247cf6e10d2e220364e"
     },
     "xmrw5xring": {
       "version": "1.0.6",
@@ -84,7 +84,7 @@
           "content": "1.初始版本"
         }
       ],
-      "sha256": "daec7e6c55819739aad092306f8e92dee045869e9b1e30a056da7bb1ddf221be"
+      "sha256": "1161c8db6fee9b2b809a51a27af0028dbb2b7f185c2da4bb4c52476df14d3c01"
     },
     "xmrw6": {
       "version": "1.0.5",
@@ -136,8 +136,8 @@
     "enableAstroBoxCreatorFeatures": true,
     "resourceCryptoV2": {
       "xmws5": "28b84798e29008cd2906f68bc1bd04c3ae0a12ca8e8969bdd42b3e57cc0a0c95",
-      "xmrw5": "d086e2ac84d86ae246c0b41c6cf9543bdb88e59db9c3f9f365d019c7de57b69f",
-      "xmrw5xring": "daec7e6c55819739aad092306f8e92dee045869e9b1e30a056da7bb1ddf221be",
+      "xmrw5": "c4fead514128245c5b76de5a5b2ac628853e7f21c4f30247cf6e10d2e220364e",
+      "xmrw5xring": "1161c8db6fee9b2b809a51a27af0028dbb2b7f185c2da4bb4c52476df14d3c01",
       "xmrw6": "b0dc6ad7a3fee96c5627ced9cc4c275ea6de44ca65e70783fd403bd1d460dce5",
       "xmws4": "2704f71c28bcd68806880a46f04da660ac79b3458109a6de03153ae32cfd04b5"
     }
