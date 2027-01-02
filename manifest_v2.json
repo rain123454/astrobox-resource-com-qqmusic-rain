@@ -3,7 +3,7 @@
     "id": "com.qqmusic.rain",
     "restype": "quick_app",
     "name": "更好的QQ音乐",
-    "description": "更好的QQ音乐，加入了搜索，推荐等功能。在后续会加入语音转文字的功能（待我再研究研究，不会太久）已适配s3/s4/s5/rw5/rw6",
+    "description": "更好的QQ音乐，加入了搜索，推荐等功能。在后续会加入语音转文字的功能（待我再研究研究，不会太久）已适配s3/s4/s5/rw5/rw6（W5系列听说有问题，先不更新）",
     "preview": [
       "media/shot1798765941.png",
       "media/shot1798765945.png",
@@ -21,10 +21,14 @@
   "links": [],
   "downloads": {
     "xmws5": {
-      "version": "1.0.2",
-      "file_name": "downloads/com.qqmusic.rain.release.1.0.2.rpk",
-      "versionCode": 2006,
+      "version": "1.0.5",
+      "file_name": "downloads/com.qqmusic.rain.release.1.0.5.rpk",
+      "versionCode": 2009,
       "updatelogs": [
+        {
+          "version": "1.0.5",
+          "content": "1.增加后台功能\n2.修复偶然性问题"
+        },
         {
           "version": "1.0.2",
           "content": "1.修复播放列表页只显示标题、不显示歌曲的问题"
@@ -34,7 +38,7 @@
           "content": "1.修复随机播放的bug"
         }
       ],
-      "sha256": "88d3e108b32fb18af3b1311a0d88a6b46772c1d2d821da6f0a39557a4a4d9641"
+      "sha256": "28b84798e29008cd2906f68bc1bd04c3ae0a12ca8e8969bdd42b3e57cc0a0c95"
     },
     "xmrw5": {
       "version": "1.0.2",
@@ -69,10 +73,14 @@
       "sha256": "075ffddae92fef1b7f0466800b66acea941f424eb2e29bf7ca598c76a89108ff"
     },
     "xmrw6": {
-      "version": "1.0.2",
-      "file_name": "downloads/com.qqmusic.rain.release.1.0.2-xmrw6.rpk",
-      "versionCode": 2006,
+      "version": "1.0.5",
+      "file_name": "downloads/com.qqmusic.rain.release.1.0.5-xmrw6.rpk",
+      "versionCode": 2009,
       "updatelogs": [
+        {
+          "version": "1.0.5",
+          "content": "1.增加后台功能\n2.修复偶然性问题"
+        },
         {
           "version": "1.0.2",
           "content": "1.修复播放列表页只显示标题、不显示歌曲的问题\n2.修复底栏UI问题"
@@ -82,29 +90,17 @@
           "content": "1.初始版本"
         }
       ],
-      "sha256": "df45cd251d415aa5b41b2cfa372136f3f2e65ae5cfc897939027ca918a988ff3"
-    },
-    "xmws3": {
-      "version": "1.0.1",
-      "file_name": "downloads/com.qqmusic.rain.release.1.0.1.rpk",
-      "versionCode": 2005,
-      "updatelogs": [
-        {
-          "version": "1.0.1",
-          "content": "1.修复播放列表页只显示标题、不显示歌曲的问题"
-        },
-        {
-          "version": "1.0.0",
-          "content": "1.初始版本"
-        }
-      ],
-      "sha256": "c40e27225f6278b7f0b3d4106d26ac4be93cbf1a3f9675728601e5ff4a664827"
+      "sha256": "b0dc6ad7a3fee96c5627ced9cc4c275ea6de44ca65e70783fd403bd1d460dce5"
     },
     "xmws4xring": {
-      "version": "1.0.2",
-      "file_name": "downloads/com.qqmusic.rain.release.1.0.2-xmws4xring.rpk",
-      "versionCode": 2006,
+      "version": "1.0.5",
+      "file_name": "downloads/com.qqmusic.rain.release.1.0.5-xmws4xring.rpk",
+      "versionCode": 2009,
       "updatelogs": [
+        {
+          "version": "1.0.5",
+          "content": "1.增加后台功能\n2.修复偶然性问题"
+        },
         {
           "version": "1.0.1",
           "content": "1.修复播放列表页只显示标题、不显示歌曲的问题"
@@ -114,13 +110,17 @@
           "content": "1.初始版本"
         }
       ],
-      "sha256": "f92010ef897912769526193bdb073118e86abce01862cb12037210f2867ddd7f"
+      "sha256": "49e16e2bd3f946b96591234b3a3682f678ad919db4a0c8e57f84bf1416aec419"
     },
     "xmws4": {
-      "version": "1.0.1",
-      "file_name": "downloads/com.qqmusic.rain.release.1.0.1-xmws4xring.rpk",
-      "versionCode": 2005,
+      "version": "1.0.5",
+      "file_name": "downloads/com.qqmusic.rain.release.1.0.5-xmws4.rpk",
+      "versionCode": 2009,
       "updatelogs": [
+        {
+          "version": "1.0.5",
+          "content": "1.增加后台功能\n2.修复偶然性问题"
+        },
         {
           "version": "1.0.1",
           "content": "1.修复播放列表页只显示标题、不显示歌曲的问题"
@@ -130,24 +130,23 @@
           "content": "1.初始版本"
         }
       ],
-      "sha256": "2faa54f7dff24debee698ea950a1e01fd62a48baeefba9640d99e1a935269ce6"
+      "sha256": "2704f71c28bcd68806880a46f04da660ac79b3458109a6de03153ae32cfd04b5"
     }
   },
   "ext": {
     "forceUpdate": {
-      "version": "1.0.2",
+      "version": "1.0.5",
       "strategy": "prompt",
-      "reason": "修复了致命BUG"
+      "reason": "1.增加后台功能\n2.修复偶然性问题"
     },
     "enableAstroBoxCreatorFeatures": true,
     "resourceCryptoV2": {
-      "xmws5": "88d3e108b32fb18af3b1311a0d88a6b46772c1d2d821da6f0a39557a4a4d9641",
+      "xmws5": "28b84798e29008cd2906f68bc1bd04c3ae0a12ca8e8969bdd42b3e57cc0a0c95",
       "xmrw5": "49c54631ad5108bbf032e3ea9942ad200fb417142a497f28ae765dde13e0cf69",
       "xmrw5xring": "075ffddae92fef1b7f0466800b66acea941f424eb2e29bf7ca598c76a89108ff",
-      "xmrw6": "df45cd251d415aa5b41b2cfa372136f3f2e65ae5cfc897939027ca918a988ff3",
-      "xmws3": "c40e27225f6278b7f0b3d4106d26ac4be93cbf1a3f9675728601e5ff4a664827",
-      "xmws4xring": "f92010ef897912769526193bdb073118e86abce01862cb12037210f2867ddd7f",
-      "xmws4": "2faa54f7dff24debee698ea950a1e01fd62a48baeefba9640d99e1a935269ce6"
+      "xmrw6": "b0dc6ad7a3fee96c5627ced9cc4c275ea6de44ca65e70783fd403bd1d460dce5",
+      "xmws4xring": "49e16e2bd3f946b96591234b3a3682f678ad919db4a0c8e57f84bf1416aec419",
+      "xmws4": "2704f71c28bcd68806880a46f04da660ac79b3458109a6de03153ae32cfd04b5"
     }
   }
 }
